@@ -1,0 +1,25 @@
+---
+title: "Literature Map Explorer"
+date: "2026-12-02"
+type: "project"
+summary: "从一篇论文的 DOI 出发，沿参考文献和后续引用双向探索，在交互图谱中查看论文之间的关系和摘要。"
+tags: ["引文网络", "文献探索", "FastAPI", "Cytoscape.js"]
+draft: false
+projectType: "personal-tool"
+status: "building"
+linkGithub: "https://github.com/fengziclassmate/Literature_Map_Explorer"
+---
+
+## 为什么做
+
+读到一篇对研究有帮助的论文，我通常会接着找两个方向：它依赖了哪些早期工作，后来又有哪些论文沿着这个方向继续做。文献地图把这两条线放在同一张图里，方便沿引文关系追踪一个问题。
+
+## 如何探索
+
+输入一篇论文的 DOI，设置向前和向后追踪的层数与论文数量上限。工具查询文献元数据、合并重复条目，然后生成可交互的引文网络。点开节点，就能在论文卡片里查看标题、摘要和出处。
+
+已有 PDF 可以附到论文卡片，并将提取出的文本按页导出为 Markdown，方便回查原文。
+
+## 当前进度
+
+中文 Web 界面和 FastAPI 后端可以在本地运行。 [查看源码和运行说明](https://github.com/fengziclassmate/Literature_Map_Explorer)

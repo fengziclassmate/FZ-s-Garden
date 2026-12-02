@@ -1,0 +1,27 @@
+---
+title: "Codex Quota for TrafficMonitor"
+date: "2026-12-02"
+type: "project"
+summary: "在 Windows 任务栏查看 Codex 剩余额度、重置倒计时和活动任务。悬停可展开各额度周期和聊天状态。"
+tags: ["Windows", "TrafficMonitor", "Codex", "桌面插件"]
+draft: false
+projectType: "personal-tool"
+status: "finished"
+linkGithub: "https://github.com/fengziclassmate/codex-quota-trafficmonitor"
+---
+
+## 为什么做
+
+同时跑几条 Codex 会话时，我想一眼知道还有多少额度、多久重置，以及任务是否在等待交互。我把这些信息做成了一个 TrafficMonitor 插件，放在 Windows 任务栏里。
+
+## 界面怎么显示
+
+任务栏只保留剩余比例、倒计时和任务状态。鼠标悬停时才展开详情，显示额度周期、重置时间和当前活动的聊天。额度通过本机 Codex 查询，任务状态根据本地会话事件汇总。
+
+![任务栏中的 Codex 额度、状态和重置倒计时，使用演示数据](/portfolio-assets/codex-quota-taskbar.png)
+
+![浅色详情面板展示各额度周期与活动任务，使用演示数据](/portfolio-assets/codex-quota-panel.png)
+
+## 获取方式
+
+Windows 用户可下载含 TrafficMonitor 的便携包，已有 x64 TrafficMonitor 的用户可单独安装插件。 [下载发布版](https://github.com/fengziclassmate/codex-quota-trafficmonitor/releases/latest)
